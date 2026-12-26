@@ -1,12 +1,12 @@
 pkgbase = bdf
 	pkgdesc = Btrfs Duplicate Finder
 	pkgver = 1.1.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/desbma/bdf
 	arch = x86_64
 	license = GPL3
 	makedepends = cargo
-	depends = gcc-libs
+	depends = libgcc
 	source = bdf-1.1.1.tar.gz::https://github.com/desbma/bdf/archive/1.1.1.tar.gz
 	sha512sums = 66c5301f14af123387142eddf9bde6f1ea878f2f548b4d3f16619622d8d2b47889b74f4312a120203524adc13787ddce26afdd04361e49b381c1cd769b1d4742
 
